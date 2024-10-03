@@ -1,9 +1,9 @@
 **CREATE DEEP FEAR ON HOW TO INSTALL**
 
 
-`repositories {
-   maven { url = "https://api.modrinth.com/maven" }
-}`
+
+`maven { url = "https://api.modrinth.com/maven" }`
+
 
 
 
