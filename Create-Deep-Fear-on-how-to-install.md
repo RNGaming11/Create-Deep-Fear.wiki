@@ -8,5 +8,5 @@
 
 
 `dependencies {
-    modImplementation "maven.modrinth:create-deep-fear:mc1.19.2-0.10.0"
+    modImplementation "maven.modrinth:create-deep-fear:VERSION"
 }`
